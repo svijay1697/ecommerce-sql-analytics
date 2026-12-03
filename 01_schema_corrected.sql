@@ -1,5 +1,5 @@
 -- ============================================================================
--- E-COMMERCE ANALYTICS (OLIST-MODELED) - DATABASE SCHEMA (CORRECTED)
+-- E-COMMERCE ANALYTICS (OLIST-MODELED) - DATABASE SCHEMA
 -- Compatible with MySQL 8.0+ / MariaDB (utf8mb4_general_ci)
 -- ============================================================================
 
